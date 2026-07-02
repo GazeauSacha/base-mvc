@@ -1,0 +1,22 @@
+.hero-details {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px;
+    gap: 2rem;
+}
+.hero-details-header {
+    display: flex;
+    flex-direction: column;
+}
+.hero-details-subinfo {
+    display: flex;
+    flex-direction: row;
+    gap: 10rem;
+}
+.hero-image {
+    width: 50%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}

@@ -1,0 +1,33 @@
+.site-header {
+  background: linear-gradient(90deg, var(--color-header-bg-start), var(--color-header-bg-end));
+  border-bottom: 2px solid var(--color-header-border);
+  color: var(--color-header-text);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.site-header .logo {
+  font-family: var(--font-header-logo);
+  font-size: 1.5em;
+  font-weight: bold;
+  color: var(--color-header-logo);
+  text-shadow: 0 0 10px var(--color-header-logo);
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--color-header-text);
+  font-weight: 500;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--color-header-link-hover);
+  text-shadow: 0 0 10px var(--color-header-link-hover);
+}

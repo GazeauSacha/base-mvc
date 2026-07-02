@@ -1,0 +1,20 @@
+:root {
+  /* Couleurs principales */
+  --color-bg: #1a1a1a;         /* couleur de fond principale */
+  --color-text: #ffffff;       /* couleur texte par défaut */
+  --color-primary: #00ffff;    /* couleur accent (liens, hover, glow) */
+  --color-secondary: #ff0000;  /* couleur secondaire (ex: titres, highlights) */
+
+  /* Header & Footer */
+  --color-header-bg: #111111;
+  --color-footer-bg: #111111;
+  --color-border: #00ffff;
+
+  /* Cartes */
+  --card-bg: rgba(30, 30, 40, 0.8);
+  --card-border: #888888;
+  --card-hover-glow: #ffffff;
+
+  /* Typo */
+  --font-main: 'Orbitron', sans-serif;
+}
